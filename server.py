@@ -47,10 +47,26 @@ class Handler(BaseHTTPRequestHandler):
             self.send(result)
         except (ValueError,KeyError,TypeError,RuntimeError) as ex:self.send({'error':str(ex)},400)
         except Exception as ex:self.send({'error':f'Processing failed: {type(ex).__name__}: {str(ex)[:300]}'},500)
-if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--port',type=int,default=8765);p.add_argument('--no-browser',action='store_true');a=p.parse_args()
-    srv=ThreadingHTTPServer(('127.0.0.1',a.port),Handler);url=f'http://127.0.0.1:{a.port}'; print('CitationGuard: '+url,flush=True)
-    if not a.no_browser:threading.Timer(.6,lambda:webbrowser.open(url)).start()
-    try:srv.serve_forever()
-    except KeyboardInterrupt:pass
-    finally:srv.server_close()
+if __name__ == '__main__':
+    p = argparse.ArgumentParser()
+    p.add_argument('--host', default='127.0.0.1')
+    p.add_argument('--port', type=int, default=8765)
+    p.add_argument('--no-browser', action='store_true')
+    a = p.parse_args()
+
+    srv = ThreadingHTTPServer((a.host, a.port), Handler)
+
+    url = f'http://127.0.0.1:{a.port}'
+    print('CitationGuard: ' + url, flush=True)
+
+    if not a.no_browser:
+        threading.Timer(
+            0.6, lambda: webbrowser.open(url)
+        ).start()
+
+    try:
+        srv.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        srv.server_close()
