@@ -65,3 +65,5 @@ The script measures evidence hit@5, sentence recall@5, accuracy, macro F1, class
 - Reimers and Gurevych, *Sentence-BERT*, EMNLP 2019. https://aclanthology.org/D19-1410/
 - Cormack, Clarke and Büttcher, *Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods*, SIGIR 2009. https://doi.org/10.1145/1571941.1572114
 - Model cards linked above. SciFact data: https://github.com/allenai/scifact.
+
+
