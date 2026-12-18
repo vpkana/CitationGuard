@@ -1,0 +1,421 @@
+{
+  "rows": [
+    {
+      "id": 1,
+      "reference": 1,
+      "page": 1,
+      "claim": "The proposed scheduler reduced inference latency by 20%",
+      "context": "The proposed scheduler reduced inference latency by 20% [1].",
+      "bibliography": "Authored fixture: Latency experiment.",
+      "source": "source_1.pdf",
+      "verdict": "SUPPORTED",
+      "reason": "Exact normalized textual match; inspect surrounding context.",
+      "evidence": [
+        {
+          "page": 1,
+          "text": "The proposed scheduler reduced inference latency by 20%.",
+          "bm25": 7.4352,
+          "similarity": 1.0,
+          "rrf": 0.032787,
+          "verdict": "SUPPORTED",
+          "reason": "Exact normalized textual match; inspect surrounding context.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The scheduler can not reduce memory consumption.",
+          "bm25": 0.9057,
+          "similarity": 0.3689,
+          "rrf": 0.032258,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "This document is an authored test fixture, not a real publication.",
+          "bm25": 0,
+          "similarity": 0.0795,
+          "rrf": 0.031258,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The experiment used a single server.",
+          "bm25": 0,
+          "similarity": 0.1528,
+          "rrf": 0.031258,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The evaluation used 1,000 samples.",
+          "bm25": 0,
+          "similarity": 0.1348,
+          "rrf": 0.03125,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "reference": 1,
+      "page": 1,
+      "claim": "The evaluation used 10,000 samples",
+      "context": "The evaluation used 10,000 samples [1].",
+      "bibliography": "Authored fixture: Latency experiment.",
+      "source": "source_1.pdf",
+      "verdict": "CONTRADICTED",
+      "reason": "Aligned statement has different values: 10,000 samples vs 1,000 samples. Verify experiment and units.",
+      "evidence": [
+        {
+          "page": 1,
+          "text": "The evaluation used 1,000 samples.",
+          "bm25": 5.208,
+          "similarity": 0.9255,
+          "rrf": 0.032787,
+          "verdict": "CONTRADICTED",
+          "reason": "Aligned statement has different values: 10,000 samples vs 1,000 samples. Verify experiment and units.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The experiment used a single server.",
+          "bm25": 0.9911,
+          "similarity": 0.2319,
+          "rrf": 0.032258,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "This document is an authored test fixture, not a real publication.",
+          "bm25": 0,
+          "similarity": 0.1267,
+          "rrf": 0.031258,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The scheduler can not reduce memory consumption.",
+          "bm25": 0,
+          "similarity": 0.147,
+          "rrf": 0.031258,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The proposed scheduler reduced inference latency by 20%.",
+          "bm25": 0,
+          "similarity": 0.1328,
+          "rrf": 0.03125,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "reference": 1,
+      "page": 1,
+      "claim": "The scheduler can reduce memory consumption",
+      "context": "The scheduler can reduce memory consumption [1].",
+      "bibliography": "Authored fixture: Latency experiment.",
+      "source": "source_1.pdf",
+      "verdict": "CONTRADICTED",
+      "reason": "Aligned wording differs by explicit negation; inspect context.",
+      "evidence": [
+        {
+          "page": 1,
+          "text": "The scheduler can not reduce memory consumption.",
+          "bm25": 5.208,
+          "similarity": 0.937,
+          "rrf": 0.032787,
+          "verdict": "CONTRADICTED",
+          "reason": "Aligned wording differs by explicit negation; inspect context.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The proposed scheduler reduced inference latency by 20%.",
+          "bm25": 0.8338,
+          "similarity": 0.3849,
+          "rrf": 0.032258,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "This document is an authored test fixture, not a real publication.",
+          "bm25": 0,
+          "similarity": 0.1284,
+          "rrf": 0.031498,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The evaluation used 1,000 samples.",
+          "bm25": 0,
+          "similarity": 0.1557,
+          "rrf": 0.031498,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The experiment used a single server.",
+          "bm25": 0,
+          "similarity": 0.126,
+          "rrf": 0.030769,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "reference": 1,
+      "page": 1,
+      "claim": "The proposed scheduler improved energy efficiency",
+      "context": "The proposed scheduler improved energy efficiency [1].",
+      "bibliography": "Authored fixture: Latency experiment.",
+      "source": "source_1.pdf",
+      "verdict": "INSUFFICIENT",
+      "reason": "No decisive evidence retrieved. This is not proof that the claim is false.",
+      "evidence": [
+        {
+          "page": 1,
+          "text": "The proposed scheduler reduced inference latency by 20%.",
+          "bm25": 2.1541,
+          "similarity": 0.5497,
+          "rrf": 0.032787,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The scheduler can not reduce memory consumption.",
+          "bm25": 0.9057,
+          "similarity": 0.2551,
+          "rrf": 0.032258,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "This document is an authored test fixture, not a real publication.",
+          "bm25": 0,
+          "similarity": 0.0507,
+          "rrf": 0.031258,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The experiment used a single server.",
+          "bm25": 0,
+          "similarity": 0.1625,
+          "rrf": 0.031258,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The evaluation used 1,000 samples.",
+          "bm25": 0,
+          "similarity": 0.1435,
+          "rrf": 0.03125,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "reference": 2,
+      "page": 1,
+      "claim": "The retrieval model achieved an accuracy of 98%",
+      "context": "The retrieval model achieved an accuracy of 98% [2].",
+      "bibliography": "Authored fixture: Retrieval experiment.",
+      "source": "source_2.pdf",
+      "verdict": "CONTRADICTED",
+      "reason": "Aligned statement has different values: 98% vs 89%. Verify experiment and units.",
+      "evidence": [
+        {
+          "page": 1,
+          "text": "The retrieval model achieved an accuracy of 89%.",
+          "bm25": 3.9561,
+          "similarity": 0.94,
+          "rrf": 0.032787,
+          "verdict": "CONTRADICTED",
+          "reason": "Aligned statement has different values: 98% vs 89%. Verify experiment and units.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The retrieval model was evaluated on English documents.",
+          "bm25": 1.4454,
+          "similarity": 0.4271,
+          "rrf": 0.032258,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "This document is an authored test fixture, not a real publication.",
+          "bm25": 0,
+          "similarity": 0.1219,
+          "rrf": 0.031498,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The evaluation used a fixed set of queries.",
+          "bm25": 0,
+          "similarity": 0.2345,
+          "rrf": 0.031498,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "reference": 2,
+      "page": 1,
+      "claim": "The retrieval model was evaluated on English documents",
+      "context": "The retrieval model was evaluated on English documents [2].",
+      "bibliography": "Authored fixture: Retrieval experiment.",
+      "source": "source_2.pdf",
+      "verdict": "SUPPORTED",
+      "reason": "Exact normalized textual match; inspect surrounding context.",
+      "evidence": [
+        {
+          "page": 1,
+          "text": "The retrieval model was evaluated on English documents.",
+          "bm25": 5.2114,
+          "similarity": 1.0,
+          "rrf": 0.032787,
+          "verdict": "SUPPORTED",
+          "reason": "Exact normalized textual match; inspect surrounding context.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The retrieval model achieved an accuracy of 89%.",
+          "bm25": 1.4454,
+          "similarity": 0.4271,
+          "rrf": 0.032258,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "This document is an authored test fixture, not a real publication.",
+          "bm25": 0,
+          "similarity": 0.194,
+          "rrf": 0.031498,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        },
+        {
+          "page": 1,
+          "text": "The evaluation used a fixed set of queries.",
+          "bm25": 0,
+          "similarity": 0.2969,
+          "rrf": 0.031498,
+          "verdict": "INSUFFICIENT",
+          "reason": "No decisive match in the tested offline rules. Manual review required.",
+          "method": "rule",
+          "nli": null
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "reference": 3,
+      "page": 1,
+      "claim": "The architecture improves multilingual reasoning",
+      "context": "The architecture improves multilingual reasoning [3].",
+      "bibliography": "Unassigned example reference.",
+      "source": "",
+      "verdict": "MISSING SOURCE",
+      "reason": "No source PDF assigned to this reference. This does not establish that the publication is nonexistent.",
+      "evidence": []
+    }
+  ],
+  "references": {
+    "1": "Authored fixture: Latency experiment.",
+    "2": "Authored fixture: Retrieval experiment.",
+    "3": "Unassigned example reference."
+  },
+  "counts": {
+    "SUPPORTED": 2,
+    "CONTRADICTED": 3,
+    "INSUFFICIENT": 1,
+    "MISSING SOURCE": 1
+  },
+  "engine": "BM25 + character trigram cosine + rules",
+  "seconds": 0.004,
+  "warnings": [
+    "Reference numbers are user-assigned; verify bibliographic identity.",
+    "Verdicts are review suggestions, not definitive factual judgments.",
+    "Numbered citations only; text extraction may lose layout or table context.",
+    "No neural weights loaded; offline rules abstain on paraphrases."
+  ]
+}
